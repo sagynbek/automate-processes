@@ -55,8 +55,8 @@ const ChangeParagraphCase = () => {
       <div className="example">
         <h3>Examples:</h3>
         <ul>
-          <li>Upper Cased Text => Upper cased text</li>
-          <li>Long Paragraph. With 2 Sentences  => Long paragraph. With 2 senteces</li>
+          <li>Upper Cased Text ={">"} Upper cased text</li>
+          <li>Long Paragraph. With 2 Sentences  ={">"} Long paragraph. With 2 senteces</li>
         </ul>
       </div>
       <div className="tool-options">

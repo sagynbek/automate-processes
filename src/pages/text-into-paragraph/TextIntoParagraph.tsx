@@ -44,8 +44,8 @@ const TextIntoParagraph = () => {
       <div className="example">
         <h3>Examples:</h3>
         <ul>
-          <li>camelCasedText => Camel cased text</li>
-          <li>helloWorld! => Hello world!</li>
+          <li>camelCasedText ={">"} Camel cased text</li>
+          <li>helloWorld! ={">"} Hello world!</li>
         </ul>
       </div>
 
