@@ -1,9 +1,13 @@
 import React from 'react';
-import { render } from '@testing-library/react';
-import App from './App';
+import { fireEvent, render, screen } from '@testing-library/react';
+import App from 'src/app/App';
 
-test('renders learn react link', () => {
-  const { getByText } = render(<App />);
-  const linkElement = getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+test('opens a tool from the dashboard and goes back', () => {
+  render(<App />);
+
+  fireEvent.click(screen.getByText('Fix paragraph cases'));
+  expect(screen.getByText('Back')).toBeInTheDocument();
+
+  fireEvent.click(screen.getByText('Back'));
+  expect(screen.getByText('Seperate joined words')).toBeInTheDocument();
 });
